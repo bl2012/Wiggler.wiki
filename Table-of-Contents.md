@@ -2,7 +2,7 @@ Welcome to the Wiggler wiki!
 
 # Table of Contents
 
-## Mechanics
+## Mechanics and Controls
 
 ## Characters
 
